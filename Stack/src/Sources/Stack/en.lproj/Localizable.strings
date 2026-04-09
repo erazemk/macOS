@@ -1,0 +1,76 @@
+/*
+  Localizable.strings
+  Stack
+
+  English localization for the Stack app
+*/
+
+// MARK: - Section Headers
+"section.upNext" = "UP NEXT";
+"section.completed" = "COMPLETED";
+
+// MARK: - Empty State
+"emptyState.title" = "Your stack is empty";
+"emptyState.hint" = "Press ⌘N to add a task";
+"emptyState.noTasks" = "No tasks yet";
+
+// MARK: - Task Actions
+"task.deleteAll" = "Delete all";
+"task.add" = "Add";
+"task.cancel" = "Cancel";
+"task.newTask" = "New Task";
+"task.newTaskPlaceholder" = "New task...";
+"task.titlePlaceholder" = "Task title";
+"task.paused" = "(paused)";
+
+// MARK: - Shortcut Reference
+"shortcut.reference.togglePopover" = "Show/hide app";
+"shortcut.reference.help" = "Help menu";
+"shortcut.reference.quit" = "Quit app";
+
+// MARK: - Button Hints (Accessibility & Help)
+"hint.pause" = "Pause (⌘S)";
+"hint.resume" = "Resume (⌘S)";
+"hint.removeTask" = "Remove task (⌘D)";
+
+// MARK: - Status Bar (Accessibility)
+"accessibility.stack" = "Stack";
+"accessibility.running" = "Running";
+"accessibility.paused" = "Paused";
+
+// MARK: - Help
+"help.menu.keyboardShortcuts" = "Keyboard Shortcuts";
+"help.title" = "Keyboard Shortcuts";
+"help.section.global" = "GLOBAL";
+"help.section.main" = "MAIN";
+"help.section.navigation" = "NAVIGATION";
+"help.section.addMode" = "ADD MODE";
+"help.section.renameMode" = "RENAME MODE";
+"help.section.help" = "HELP";
+"help.shortcut.togglePopover" = "Show or hide Stack from anywhere";
+"help.shortcut.toggleHelp" = "Show or hide this help view";
+"help.shortcut.closeHelp" = "Close help";
+"help.shortcut.newTask" = "Show the add-task input";
+"help.shortcut.makeActive" = "Make the focused in-progress task active";
+"help.shortcut.toggleTimer" = "Start or stop the current task timer";
+"help.shortcut.toggleCompletion" = "Complete or uncomplete the focused task";
+"help.shortcut.deleteTask" = "Delete the focused task";
+"help.shortcut.renameTask" = "Rename the focused task";
+"help.shortcut.quit" = "Quit Stack";
+"help.shortcut.navigateUp" = "Move focus up";
+"help.shortcut.navigateDown" = "Move focus down";
+"help.shortcut.reorderUp" = "Move the focused in-progress task up";
+"help.shortcut.reorderDown" = "Move the focused in-progress task down";
+"help.shortcut.resetFocus" = "Reset focus to the current task";
+"help.shortcut.addTask" = "Add the new task";
+"help.shortcut.addActiveTask" = "Add the new task as the current task";
+"help.shortcut.cancelAdd" = "Cancel adding a task";
+"help.shortcut.confirmRename" = "Confirm the task rename";
+"help.shortcut.cancelRename" = "Cancel renaming the task";
+
+// MARK: - Errors
+"error.saveFailed" = "Couldn't save your changes.";
+"error.loadFailed" = "Couldn't load your saved tasks.";
+"error.startupFailureTitle" = "Stack couldn't open its task storage";
+"error.startupFailureMessage" = "Please relaunch Stack. If this keeps happening, restore your data from backup or reset the app's local storage.";
+"error.dismiss" = "Dismiss";
